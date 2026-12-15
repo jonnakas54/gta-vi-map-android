@@ -31,7 +31,7 @@ jobs:
           gradle-version: "8.9"
 
       - name: Extract project
-        run: unzip -q GTA_VI_Map_Android_GitHub_Build.zip -d .
+        run: unzip -q Leonida_Offline_Android_GitHub_Build_v2.zip -d .
 
       - name: Build APK
         working-directory: GTA_VI_Map_Android
